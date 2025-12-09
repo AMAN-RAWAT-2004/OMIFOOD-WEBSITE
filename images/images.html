@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Nutrition Info</title>
+  <style>
+    .info-container {
+      font-family: Arial, sans-serif;
+      color: #333;
+      max-width: 300px;
+      line-height: 1.6;
+    }
+
+    .tag {
+      background-color: #4caf50;
+      color: white;
+      padding: 3px 10px;
+      border-radius: 15px;
+      font-size: 12px;
+      display: inline-block;
+      margin-bottom: 10px;
+    }
+
+    .info-item {
+      display: flex;
+      align-items: center;
+      margin: 8px 0;
+    }
+
+    .info-item svg {
+      width: 18px;
+      height: 18px;
+      margin-right: 8px;
+      fill: #ff8800;
+    }
+
+    .info-text {
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+
+<div class="info-container">
+  <div class="tag">VEGETARIAN</div>
+
+  <h2>Japanese Gyoza</h2>
+
+  <!-- Calories -->
+  <div class="info-item">
+    <svg viewBox="0 0 24 24">
+      <path d="M12 2C8.13 8.17 4 12.74 4 16.5C4 20.09 7.13 23 11 23s7-2.91 7-6.5c0-3.76-4.13-8.33-6-14.5z"></path>
+    </svg>
+    <div class="info-text">650 calories</div>
+  </div>
+
+  <!-- NutriScore -->
+  <div class="info-item">
+    <svg viewBox="0 0 24 24">
+      <path d="M7 2v20h2V2H7zm8 0v9h2V2h-2zm-4.41 2.59L7.17 8l3.42 3.41 1.41-1.41L9.99 8l2.42-2.42-1.41-1.41z"></path>
+    </svg>
+    <div class="info-text">NutriScore ® 72</div>
+  </div>
+
+  <!-- Rating -->
+  <div class="info-item">
+    <svg viewBox="0 0 24 24">
+      <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path>
+    </svg>
+    <div class="info-text">4.9 rating (537)</div>
+  </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,1260 @@
+*{
+    font-family: "Rubik", sans-serif;
+    color: #555;
+}
+.logo{
+
+    max-width: 170px;
+    margin-left: 20px;
+}
+body{
+    
+     margin: 0;
+}
+
+html{
+    max-width: 100%;
+    scroll-behavior: smooth;
+}
+a{
+
+    text-decoration: none;
+    color: black;
+}
+ul{
+    list-style: none;
+    max-width: fit-content;
+}
+header{
+   
+    background-color: white;
+}
+
+header .nav-logo .logo{
+    width: 200px;
+    background-color: white;
+    
+}
+header .nav-menu{
+    display: flex;
+     align-items: center;
+     gap: 20px;
+     padding: 20px;
+      margin: 0;
+      background-color:white;
+}
+/* navigation bar */
+
+.nav-menu .nav-item .nav-link{
+
+  margin-right: 35px;
+  font-family: "Rubik", sans-serif;
+  font-weight: bold;
+  font-size: large;
+  transition: 0.3s ease;
+}
+.nav-bar .nav-menu{
+    display: flex;
+    gap: 10px;
+}
+
+.nav-menu .nav-item .nav-link:hover{
+
+    color: orange;
+}
+.nav-button{
+
+    padding: 10px 20px;
+    color: white;
+    background-color: #e67e22;
+    font-family: "Rubik", sans-serif;
+  font-weight: bold;
+  font-size: medium;
+  margin-right: 20px;
+  border:none;
+  border-radius: 5px;
+   transition: 0.3s ease;
+}
+.nav-button:hover{
+    background-color: #d47018;
+}
+
+header .nav-bar{
+
+    display: flex;
+    align-items: center;
+    padding: 20px;
+   justify-content: space-between;
+    background-color: white;
+    max-width: 100%;
+}
+
+/* hero section */
+.hero-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 80px;
+   
+}
+.hero-section{
+
+     padding: 0 28px;
+}
+.hero{
+    background-color: #fdf2e9;
+    padding: 80px;
+   
+}
+.image-hero{
+    width: 500px;
+    height: 500px;
+}
+.text-content .heading{
+
+       font-size:42px;
+    line-height: 1.05;
+    margin-bottom: 50px;
+    color: #333;
+    max-width: 480px;
+    letter-spacing: -0.5px;
+    font-weight: 800;
+font-family: "Rubik", sans-serif;
+}
+.text-content .description{
+
+    font-size: 18px;
+    line-height: 1.6;
+    max-width: 480px;
+    color: #555;
+    font-family: "Rubik", sans-serif;
+    margin-bottom: 40px;
+}
+.first {
+
+    padding: 15px 30px;
+    background-color: #e67e22;
+   font-size: 20px;
+    color: white;
+    font-weight: bolder;
+    margin-bottom: 40px;
+    border: none;
+    border-radius: 10px;
+    margin-right: 20px;
+    transition: 0.3s ease;
+}
+.first:hover{
+
+    background-color: #d47018;
+}
+.second {
+
+    padding: 15px 30px;
+    background-color: white;
+    font-size: 20px;
+    color: #555;
+    font-weight: bolder;
+    margin-bottom: 40px;
+    border: 3px solid transparent;
+    border-radius: 10px;
+     transition: 0.3s ease;
+}
+.second:hover{
+
+    border: 3px solid white;
+    background-color: transparent;
+}
+.images .customers-image{
+
+    border-radius: 50%;
+    max-width: 43px;
+    margin-left: -15px;
+    border: 3px solid white;
+}
+.customers{
+    margin-top: 50px;
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+.reviews{
+
+    font-size: 18px;
+    line-height: 1.6;
+    max-width: 480px;
+    color: #555;
+    font-family: "Rubik", sans-serif;
+    font-weight: bolder;
+
+}
+.reviews span {
+
+    color: #e67e22;
+}
+.text-ads{
+
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding-bottom: 50px;
+}
+.text-ads h2 {
+
+    color: black;
+    text-transform: uppercase;
+    font-size: medium;
+    font-family: "Rubik", sans-serif;
+    padding: 40px 20px;
+    opacity: 50%;
+
+}
+ .company-logo{
+
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    gap: 30px;
+    align-items: center;
+ }
+ .logo-ad{
+
+    max-width: 200px;
+    filter: brightness(0);
+    opacity: 50%;
+   
+ }
+ /* how it works styling*/
+ .section-how .title{
+
+    font-family: "Rubik", sans-serif;
+    color: #e67e22;
+     font-size: large;
+     font-weight: bold;
+     text-transform: uppercase;
+     margin-bottom: 0;
+ }
+ .section-how{
+
+    padding: 50px 50px;
+ }
+
+
+.section-how .descri{
+
+    max-width:max-content;
+    font-size: 35px;
+    color: black;
+    font-weight: bold;
+    margin-top: 20px;
+
+}
+.container-how .text-part .step-number{
+
+    font-size: 90px;
+    opacity: 30%;
+    margin-bottom: 20px;
+}
+.container-how .text-part .step-heading{
+
+    font-size: 22px;
+}
+.container-how .text-part .step-description{
+
+    max-width: 484px;
+    line-height: 2;
+    color: rgb(78, 78, 78);
+}
+.container-how .text-part{
+
+    padding-left: 20px;
+    justify-content: center;
+    
+}
+.container-how .step-1,.step-3,.step-2{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    row-gap: 80px;
+    column-gap: 40px;
+}
+.container-how{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    padding: 50px;
+    justify-content: space-between;
+}
+
+.container-how .image-part {
+   
+   display: flex;
+   align-items: center;
+   justify-content: center;   
+}
+.container-how .image-part .mobile-image{
+
+    max-width: 180px;
+}
+
+.image-part{
+    position:relative;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+.image-part::before,.image-part::after{
+    content:"";
+    display:block;
+    border-radius:50%;
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%, -50%);
+}
+
+.image-part::before{
+    width:330px;
+    padding-bottom:50%;
+    background-color:#fdf2e9;
+    z-index:-2;
+}
+.image-part::after
+{  
+    width:250px;
+    padding-bottom:34%;
+    background-color:#fae5d3;
+    z-index:-1;
+}
+/* meals styling*/
+.meals-section{
+    padding: 50px;
+    background-color: rgb(255, 245, 245);
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+  
+}
+
+.link-all{
+
+    text-align: center;
+}
+.link-all .recipe {
+
+    font-size: larger;
+    text-decoration: underline;
+    color: #e67e22;
+    transition: 0.3s ease;
+
+}
+.link-all .recipe:hover{
+    color: #d47018;
+    text-decoration: none;
+}
+
+ .meals-section .title{
+
+    font-family: "Rubik", sans-serif;
+    color: #e67e22;
+     font-size: large;
+     font-weight: bold;
+     text-transform: uppercase;
+     margin-bottom: 0;
+ }
+   .meals-section .descri{
+
+    max-width:max-content;
+    font-size: 35px;
+    color: black;
+    font-weight: bold;
+    margin-top: 20px;
+
+}
+.meal-content,.meal-container{
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.meals .meals-image{
+
+    width: 320px;
+    
+    
+    
+}
+.meals-description{
+
+    padding: 40px;
+}
+.meals {
+
+    background-color: white;
+    max-width: 320px;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s ease;
+    
+}
+.meals:hover {
+  transform: translateY(-1.2rem);
+  box-shadow: 0 3.2rem 6.4rem rgba(0, 0, 0, 0.06);
+}
+.meals-description .meal-tag{
+             
+            background-color: green;
+            color: white;
+            font-size: small;
+     font-weight: bold;
+     border-radius: 5px;
+     text-transform: uppercase;
+     padding: 4px 5px;
+     margin-bottom: 10px;
+
+}
+.meals-description .meal-name{
+
+    font-weight: bold;
+    font-size: 20px;
+}
+.meals-attribute{
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    color:grey;
+    padding: 0;
+   
+}
+.meal-container{
+
+    display: flex;
+    flex-direction: row;
+   gap: 70px;
+}
+  svg {
+      width: 25px;
+      height: 25px;
+      margin-right: 10px;
+      fill: #ff8800;
+    }
+    .diets .diet-heading{
+
+        font-size: 30px;
+        
+    }
+    ul li {
+        display: flex;
+        align-items: center;
+       
+
+    }
+    .diets .diet .diet-item .item-text{
+        font-size: large;
+        line-height: 2.4;
+        color: #555;
+        
+    }
+    .diets ul{
+
+        padding-left: 0;
+    }
+    /* testimonial styling*/
+
+    .testimonials-section{
+
+        max-width: 100%;
+        background-color: #fdf2e9;
+        
+    }
+ .testimonials-section .title{
+
+    font-family: "Rubik", sans-serif;
+    color: #e67e22;
+     font-size: large;
+     font-weight: bold;
+     text-transform: uppercase;
+     
+ }
+  .testimonials-section .testimonial-text{
+
+    
+    max-width:max-content;
+    font-size: 35px;
+    color: black;
+    font-weight: bold;
+    margin-top: 20px;
+   
+  }
+  .figure{
+
+    width: 229px;
+    height: 300px;
+  }
+ .figure .testimonial-image{
+
+            width: 60px;
+            border-radius: 50%;
+ }
+ .figure .testimonial-internal-text {
+   
+    font-size: 16px;
+    max-width: 229px;
+    line-height: 1.8;
+    
+ }
+ .testimonial{
+      display: grid;
+      grid-template-columns:1fr 1fr ;
+      row-gap: 43px;
+      column-gap: 72px;
+      
+    
+ }
+ .gallery-item .gallery-image{
+
+    width: 200px;
+    transition: all 0.4s;
+ }
+ .gallery-item .gallery-image:hover{
+
+    transform: scale(1.1);
+ }
+
+ .testimonial-gallery{
+
+    display: grid;
+    grid-template-columns: 219px 219px 219px;
+    row-gap: 14px;
+    column-gap: 14px;
+    padding-top: 50px;
+    
+ }
+ .testimonials-section .test {
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 40px;
+    padding: 50px;
+    
+ }
+   /* pricing styling*/
+ .pricing-section {
+
+        padding: 86px 28px;
+        background-color: white;
+ }
+ .pricing-section .text-container{
+
+    margin-left: 125px;
+ }
+  .pricing-section .text-container .title{
+
+    font-family: "Rubik", sans-serif;
+    color: #e67e22;
+     font-size: large;
+     font-weight: bold;
+     text-transform: uppercase;
+     
+ }
+    .pricing-section .text-container .description-text{
+
+    
+    max-width:max-content;
+    font-size: 40px;
+    color: black;
+    font-weight: bold;
+    margin-top: 20px;
+   
+  }
+  .pricing-section .pricing-plans{
+
+    display: grid;
+    grid-template-columns: 454px 454px;
+    gap: 40px;
+    justify-content: center;
+    margin-bottom: 40px;
+
+   
+    
+  }
+   .pricing-section .pricing-plans .pricing-plan-start{
+
+  max-width: 75%;
+    border: 2px solid #fdf2e9;
+    background-color: white;
+    text-align: center;
+    padding: 50px;
+    border-radius: 10px;
+   }
+      .pricing-section .pricing-plans .pricing-plan-complete{
+
+    max-width: 75%;
+    border: 2px solid white;
+    background-color: #fdf2e9;
+    text-align: center;
+    padding: 50px ;
+    border-radius: 10px;
+    position: relative;
+    overflow: hidden;
+   }
+   .pricing-section .pricing-plans .pricing-plan-complete::before{
+
+    content: 'Best value';
+    background-color: #ffd43b;
+    padding: 6px 60px;
+    position: absolute;
+    color: black;
+    font-size: 11px;
+    font-weight: 700;
+    top: 6%;
+    right: -10%;
+    transform: rotate(45deg);
+    
+
+
+   }
+   .pricing-section .pricing-plans .pricing-plan-complete header {
+
+    background-color: transparent;
+   }
+
+ .pricing-section .pricing-plans .pricing-plan-start .package , .pricing-plan-complete .package{
+
+    font-family: "Rubik", sans-serif;
+    color: #e67e22;
+     font-size: larger;
+     font-weight: bold;
+     text-transform: uppercase;
+     margin-bottom: 28px;
+     
+ }
+  .pricing-section .pricing-plans .pricing-plan-start .price,.pricing-plan-complete .price{
+
+      
+    font-size: 55px;
+    margin-top: 0;
+    font-weight: bold;
+    margin-bottom: 20px;
+      text-align: center;
+  }
+  .pricing-section .pricing-plans .pricing-plan-start .context,.pricing-plan-complete .context{
+
+    font-size: larger;
+    margin-bottom: 50px;
+  }
+.pricing-section .pricing-plans .pricing-plan-start .list,.pricing-plan-complete .list {
+
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    font-size: larger;
+    margin-bottom: 50px;
+   
+}
+.pricing-section .pricing-plans .pricing-plan-start .starter-button ,.pricing-plan-complete .starter-button{
+
+    padding: 15px 25px;
+    color: white;
+    background-color: #e67e22;
+    border-radius: 10px;
+    font-size: large;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+.pricing-section .pricing-plans .pricing-plan-start .starter-button:hover ,.pricing-plan-complete .starter-button:hover{
+
+    background-color: #d47018;
+}
+.pricing-section .price-context .context{
+
+    text-align: center;
+}
+.pricing-section .feature-container .feature .feature-title{
+
+    max-width:max-content;
+    font-size: 25px;
+    color: black;
+    font-weight: bold;
+    margin-top: 20px;
+
+}
+
+.pricing-section .feature-container .feature .feature-description{
+    font-size: 17px;
+    max-width: 230px;
+    line-height: 1.8;
+}
+.pricing-section .feature-container{
+
+    display: flex;
+    flex-direction: row;
+    column-gap: 60px;
+    justify-content: center;
+    margin-top: 80px;
+}
+.tryforfree-section{
+    display: flex;
+    justify-content: center;
+    margin: 80px 0;
+    
+}
+.tryforfree-container{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    justify-content: center;
+ background-image: linear-gradient(to right bottom, #eb984e, #e67e22);
+
+    border-radius: 11px;
+    width: 1080px;
+    overflow: hidden;
+    
+}
+
+.tryforfree-container .sign-in-image .eating{
+
+    width: 360px;
+
+}
+.tryforfree-container .sign-in-form{
+
+    max-width: 559px;
+    padding: 43px 57px 57px;
+}
+.tryforfree-container .sign-in-form .sign-in-heading{
+      
+        max-width:max-content;
+    font-size: 34px;
+    color: #45260a;
+    font-weight: bolder;
+    margin: 0 0 28px;
+
+}
+.tryforfree-container .sign-in-form .sign-in-description{
+
+    font-size: 16px;
+    margin: 0px 0px 43px;
+    color: #45260a;
+    line-height: 1.8;
+}
+.tryforfree-container .sign-in-form .form{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+   row-gap: 20px;
+   column-gap: 28px;
+}
+
+.tryforfree-container .sign-in-form .form .sign-in label{
+
+    margin-bottom: 10px;
+    font-size: 14px;
+    display: block;
+color: #45260a;
+font-weight: bold;
+}
+.tryforfree-container .sign-in-form .form   button{
+
+    padding: 10px;
+    color: #fdf2e9;
+    background-color: #45260a;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bolder;
+    transition: 0.3s ease;
+    align-self: end;
+}
+.tryforfree-container .sign-in-form .form   button:hover{
+
+    color: #45260a;
+    background-color: #fdf2e9;
+}
+.tryforfree-container .sign-in-form .form input ,select{
+
+    padding: 10px ;
+    background-color: #fdf2e9;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+     max-width: 100%;
+     margin-right: 0;
+     color: #45260a;
+}
+.tryforfree-container .sign-in-form .form option{
+ 
+    background-color: #fdf2e9;
+    color: #45260a;
+}
+footer{
+    padding: 119px 0;
+    border-top: 2px solid #eee;
+}
+footer .container{
+
+    padding: 0 28px;
+    display: grid;
+    grid-template-columns: 209px 209px 134px 134px 134px;
+    column-gap: 46px;
+    justify-content: center;
+}
+footer .footer-logo img{
+    margin-left: 0;
+    margin-bottom: 28px;
+}
+footer .social-link-list{
+    display: flex;
+    gap: 25px;
+    margin: 0;
+}
+footer .social-link-list .social-link{
+
+    font-size: larger;
+}
+footer .container .logo-col{
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+    max-width: 209px;
+   
+  
+}
+footer .container .logo-col .copyright{
+
+    font-size: 12px;
+     margin-top: 59px;
+}
+footer .container .address-col{
+    display: flex;
+    flex-direction: column;
+    max-width: 209px;
+    
+  
+}
+footer .container .address-col .address .add-text{
+
+    margin:0 0 21px;
+    font-size: 14px;
+}
+footer .container .address-col .address .add-loc{
+
+         font-size: 14px;
+
+}
+footer .container .address-col .footer-heading{
+
+    color: #45260a;
+    font: 16px;
+    font-weight: 500;
+    margin: 0 0 36px;
+}
+
+footer .container .nav-col .footer-heading{
+
+    color: #45260a;
+    font: 16px;
+    font-weight: 500;
+    margin: 0 0 36px;
+}
+footer .container .nav-col{
+
+    max-width: 134px;
+}
+footer .container .nav-col ul{
+
+       display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+    font-size: 14px;
+    padding: 0;
+    
+} 
+
+@media screen and (max-width: 900px) {
+
+/*
+ .nav-menu{
+    display: block;
+    position: fixed;
+    left: 0; 
+    bottom: 0;
+    width:100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    background-color: white;
+}
+.nav-menu .nav-item{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+    */
+
+.hero-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+.hero{
+    
+    padding: 40px 20px;
+   
+}
+html{
+
+    font-size: 50%;
+}
+    
+.image-hero{
+
+    width: 350px;
+    height: 350px;
+}
+.text-content .heading{
+
+  
+    font-size: 30px;
+    text-align: center;
+    
+}
+.text-content .description{
+
+    font-size: 14px;
+    text-align: center;
+}
+.hero .first , .second{
+
+    display: inline-block;
+    padding: 15px 20px;
+    font-size: 16px;
+    align-items: center;
+    justify-content: center;
+} 
+.customers {
+
+    margin-top: 25px;
+  
+    justify-content: center;
+}
+.customers .customers-image{
+
+    width: 30px;
+
+   
+}
+.customers .images {
+    max-width: 150px;
+    
+}
+.customers .reviews{
+
+    max-width: 220px;
+    font-size: 14px;
+    text-align: center;
+}
+.text-ads h2 {
+
+    font-size: 10px;
+    padding-bottom: 20px;
+
+}
+
+
+ .logo-ad{
+
+    max-width: 50px;
+ }
+ .section-how .container-how{
+
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    
+   
+ }
+ .section-how .container-how .text-part .step-number{
+
+    font-size: 55px;
+ }
+  .section-how .container-how .text-part .step-description{
+
+    font-size: 16px;
+    max-width: 400px;
+  }
+  .section-how .title-content .title{
+
+    font-size: 14px;
+    font-weight: bold;
+    padding-bottom: 20px;
+  }
+  .section-how .title-content .descri{
+
+    
+    font-size: 30px;
+  }
+
+    .section-how .container-how .image-part  
+    {
+            transform: translateY(2.4rem);
+            
+    }   
+    .container-how .image-part .mobile-image{
+   
+    margin: 50px 100px;
+      
+
+} 
+.container-how{
+   
+    gap: 0px;
+   
+}
+.section-how .container-how .step-1 ,.step-3{
+    display: flex;
+    flex-direction: column-reverse;
+
+
+}
+.section-how .container-how .step-2{
+    display: flex;
+    flex-direction: column;
+
+
+}
+
+.meals-section .descri{
+   
+    font-size: 28px;
+    text-align: center;
+    color: #333;
+}
+.meal-container{
+
+    display: flex;
+    flex-direction: column;
+   row-gap: 50px;
+}
+.meal-container .meals{
+
+    max-width: 450px;
+}
+.meal-container .diets .diet-heading{
+
+    font-size: 20px;
+}
+.meal-container .diets .diet .item-text{
+
+    font-size: 14px;
+}
+.meals-section .link-all{
+
+    font-size: 14px;
+}
+.testimonials-section{
+
+    max-width: 500px;
+    padding-right: 20px;
+    
+}
+.testimonials-section .test {
+
+      display: grid;
+      grid-template-columns:1fr ;
+      padding: 50px 30px;
+      
+
+}
+.testimonials-section .title{
+
+    font-size: 14px;
+}
+.testimonials-section .testimonial-text{
+    max-width: 400px;
+    font-size: 28px;
+    margin-top: 10px;
+    color: #333;
+}
+.testimonials-section .testimonial-content .testimonial{
+
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+}
+.testimonials-section  .testimonial .figure{
+
+    width: 400px;
+    height: 200px;
+    
+}
+ .figure .testimonial-internal-text {
+   
+  
+    max-width: 400px;
+    font-size: 14px;
+    
+ }
+  .figure .testimonial-name{
+
+    font-size: 12px;
+  }
+.gallery-item .gallery-image{
+
+    width: 100px;
+}
+  .testimonial-gallery{
+
+
+    grid-template-columns: 1fr 1fr 1fr 1fr ;
+    column-gap: 10px;
+    row-gap: 10px;
+  }
+  .pricing-section .text-container .title{
+
+    font-size: 14px;
+
+  }
+   .pricing-section .text-container{
+
+    margin-left: 0px;
+    
+ }
+ .pricing-section .text-container .description-text{
+
+    font-size: 28px;
+    color: #333;
+    
+ }
+   .pricing-section .pricing-plans{
+
+    display: grid;
+    grid-template-columns: 1fr;
+   
+
+   
+    
+  }
+  .pricing-section .pricing-plans .pricing-plan-start .package , .pricing-plan-complete .package{
+
+    font-size: 16px;
+    
+
+  }
+   .pricing-section .pricing-plans .pricing-plan-start .context,.pricing-plan-complete .context{
+
+    font-size: 14px;
+   
+  }
+  .pricing-section .pricing-plans .pricing-plan-start .list,.pricing-plan-complete .list{
+
+    font-size: 14px;
+    
+  }
+  .pricing-section .price-context{
+
+    font-size: 13px;
+    line-height: 1.8;
+  }
+  .pricing-section .feature-container{
+
+    display: flex;
+    flex-direction: column;
+    row-gap: 30px;
+    
+}
+.pricing-section .feature-container .feature .feature-description{
+    font-size: 14px;
+    max-width: 400px;
+   
+}
+.pricing-section .feature-container .feature .feature-title{
+
+    max-width:max-content;
+    font-size: 20px;
+    color: #333;
+    font-weight: bold;
+    margin-top: 25px;
+
+}
+.tryforfree-container{
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: center;
+    align-items: center;
+    width: 450px;  
+     
+}
+.tryforfree-container .sign-in-image .eating{
+
+    width: 450px;
+    height: 250px;
+    object-fit: cover;
+}
+.tryforfree-container .sign-in-form{
+
+    max-width: 400px;
+    padding: 50px 20px;
+    align-items: center;
+}
+.tryforfree-container .sign-in-form .sign-in-heading{
+
+
+    font-size: 25px;
+}
+.tryforfree-container .sign-in-form .sign-in-description{
+
+    font-size: 15px;
+    
+}
+
+.tryforfree-container .sign-in-form .form   button{
+
+    max-width: 100%;
+   
+}
+.tryforfree-container .sign-in-form .form {
+
+     grid-template-columns: 1fr ;
+     row-gap: 20px;
+     padding-right: 20px;
+
+}
+
+.tryforfree-container .sign-in-form .form input ,select{
+
+    width: 380px
+    
+     
+}
+footer .container {
+
+    
+   display: grid;
+   grid-template-columns: 1fr 1fr 1fr;
+   gap: 40px;
+
+}
+footer .footer-logo img{
+    width: 120px;
+    
+}
+footer .logo-col .copyright {
+
+    margin: 0;
+}
+
+footer .social-link-list .social-link{
+
+    font-size: 20px;
+}
+footer .container  .footer-heading {
+
+    
+    font-size: 16px;
+}
+}
